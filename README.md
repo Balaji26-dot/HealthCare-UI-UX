@@ -25,8 +25,4 @@ simple and user-friendly interface.
 - UI Design
 - Prototyping
 
-## Figma Prototype
-Paste your Figma link here.
 
-## Project Screenshots
-Add your exported UI screenshots here.
